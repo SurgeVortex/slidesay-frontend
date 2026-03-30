@@ -27,17 +27,17 @@
     "security:check": "npm outdated"
   },
   "dependencies": {
-    "@azure/msal-browser": "^4.26.1",
-    "@azure/msal-react": "^3.0.21",
-    "@grafana/faro-react": "^2.0.2",
+    "@azure/msal-browser": "^4.30.0",
+    "@azure/msal-react": "^3.0.29",
+    "@grafana/faro-react": "^2.3.1",
     "@grafana/faro-web-tracing": "^2.0.2",
-    "@opentelemetry/api": "^1.9.0",
+    "@opentelemetry/api": "^1.9.1",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-helmet-async": "^2.0.5",
-    "react-router-dom": "^7.13.0",
+    "react-router-dom": "^7.13.2",
     "reveal.js": "^5.2.1",
-    "zustand": "^5.0.11"
+    "zustand": "^5.0.12"
   },
   "devDependencies": {
     "@axe-core/playwright": "^4.11.0",
